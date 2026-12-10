@@ -300,6 +300,8 @@ else:
             print(f"         - Qg change (clipped to limit)")
             print(f"         - Vm change (adjusted to maintain power balance with fixed Qg)")
     else:
+        qg_final = qg_initial.copy()
+        vm_final = pf_result['vm'].copy()
         print(f"\n5. NO VIOLATIONS - No correction needed!")
 
 # ============================================
